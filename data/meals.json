@@ -1,0 +1,230 @@
+[
+  {
+    "id": 301,
+    "name": "Greek Yogurt Berry Bowl",
+    "goal": "Weight loss",
+    "type": "Breakfast",
+    "minutes": 5,
+    "kcal": 305,
+    "protein": 24,
+    "carbs": 40,
+    "fat": 6,
+    "why": "High in protein for its calories, which helps you stay full while eating in a calorie deficit.",
+    "ingredients": [
+      "200 g plain non-fat Greek yogurt",
+      "100 g mixed berries (fresh or frozen)",
+      "15 g rolled oats",
+      "10 g chia seeds",
+      "1 tsp honey"
+    ],
+    "steps": [
+      "Spoon the yogurt into a bowl.",
+      "Top with the berries, oats and chia seeds.",
+      "Drizzle with honey and serve immediately."
+    ],
+    "image": "images/meal-greek-yogurt-berry-bowl.svg"
+  },
+  {
+    "id": 302,
+    "name": "Grilled Chicken & Quinoa Salad",
+    "goal": "Weight loss",
+    "type": "Lunch",
+    "minutes": 25,
+    "kcal": 360,
+    "protein": 42,
+    "carbs": 24,
+    "fat": 10,
+    "why": "Lean protein and plenty of vegetables give a large, filling portion for relatively few calories.",
+    "ingredients": [
+      "120 g chicken breast",
+      "80 g cooked quinoa",
+      "1 large handful of mixed salad leaves",
+      "1/2 cucumber and 6 cherry tomatoes",
+      "1 tsp olive oil + juice of 1/2 lemon"
+    ],
+    "steps": [
+      "Season the chicken and grill for 6–7 minutes per side until cooked through.",
+      "Rest the chicken for 3 minutes, then slice.",
+      "Chop the vegetables and combine with the salad leaves and quinoa.",
+      "Top with the chicken and dress with olive oil and lemon juice."
+    ],
+    "image": "images/meal-grilled-chicken-and-quinoa-salad.svg"
+  },
+  {
+    "id": 303,
+    "name": "Lentil & Vegetable Soup",
+    "goal": "Weight loss",
+    "type": "Dinner",
+    "minutes": 35,
+    "kcal": 320,
+    "protein": 18,
+    "carbs": 48,
+    "fat": 6,
+    "why": "Lentils provide plant protein and fibre, making this soup very filling.",
+    "ingredients": [
+      "60 g dry red lentils",
+      "1 carrot and 1 celery stick, diced",
+      "1/2 onion and 1 garlic clove, chopped",
+      "200 g chopped tomatoes",
+      "1 tsp olive oil, cumin, salt and pepper",
+      "400 ml low-salt vegetable stock"
+    ],
+    "steps": [
+      "Soften the onion, garlic, carrot and celery in the oil for 5 minutes.",
+      "Add the cumin, lentils, tomatoes and stock.",
+      "Simmer for 20–25 minutes until the lentils are soft.",
+      "Season and blend partly if you prefer a thicker soup."
+    ],
+    "image": "images/meal-lentil-and-vegetable-soup.svg"
+  },
+  {
+    "id": 304,
+    "name": "Chicken, Rice & Broccoli Bowl",
+    "goal": "Muscle gain",
+    "type": "Lunch",
+    "minutes": 30,
+    "kcal": 650,
+    "protein": 54,
+    "carbs": 64,
+    "fat": 19,
+    "why": "A classic training meal: plenty of protein for muscle repair and carbohydrates to refuel.",
+    "ingredients": [
+      "150 g chicken breast",
+      "200 g cooked rice (about 70 g dry)",
+      "100 g broccoli florets",
+      "1 tbsp olive oil",
+      "Garlic, paprika, salt and pepper"
+    ],
+    "steps": [
+      "Cook the rice according to the packet instructions.",
+      "Season the chicken and pan-fry in the oil for 6–7 minutes per side.",
+      "Steam the broccoli for 4–5 minutes.",
+      "Slice the chicken and serve over the rice with the broccoli."
+    ],
+    "image": "images/meal-chicken-rice-and-broccoli-bowl.svg"
+  },
+  {
+    "id": 305,
+    "name": "Peanut Butter Banana Oats",
+    "goal": "Muscle gain",
+    "type": "Breakfast",
+    "minutes": 10,
+    "kcal": 620,
+    "protein": 22,
+    "carbs": 96,
+    "fat": 17,
+    "why": "Energy-dense and easy to eat, helping you reach a calorie surplus.",
+    "ingredients": [
+      "80 g rolled oats",
+      "250 ml semi-skimmed milk",
+      "1 banana, sliced",
+      "1 tbsp (16 g) peanut butter",
+      "Pinch of cinnamon"
+    ],
+    "steps": [
+      "Heat the oats and milk in a pan, stirring, for 4–5 minutes.",
+      "Pour into a bowl and stir in the cinnamon.",
+      "Top with the sliced banana and peanut butter."
+    ],
+    "image": "images/meal-peanut-butter-banana-oats.svg"
+  },
+  {
+    "id": 306,
+    "name": "Salmon, Sweet Potato & Greens",
+    "goal": "Muscle gain",
+    "type": "Dinner",
+    "minutes": 35,
+    "kcal": 510,
+    "protein": 36,
+    "carbs": 45,
+    "fat": 20,
+    "why": "Salmon provides high-quality protein and omega-3 fats; sweet potato adds carbohydrates and fibre.",
+    "ingredients": [
+      "150 g salmon fillet",
+      "200 g sweet potato",
+      "2 handfuls of spinach or green beans",
+      "Lemon, garlic, salt and pepper"
+    ],
+    "steps": [
+      "Cube the sweet potato and roast at 200 °C for 25 minutes.",
+      "Season the salmon and bake for the last 12–15 minutes.",
+      "Steam or sauté the greens for 2–3 minutes.",
+      "Serve with a squeeze of lemon."
+    ],
+    "image": "images/meal-salmon-sweet-potato-and-greens.svg"
+  },
+  {
+    "id": 307,
+    "name": "Veggie Omelette & Wholegrain Toast",
+    "goal": "Maintenance",
+    "type": "Breakfast",
+    "minutes": 15,
+    "kcal": 395,
+    "protein": 27,
+    "carbs": 32,
+    "fat": 17,
+    "why": "A balanced mix of protein, carbohydrates and fats to start the day.",
+    "ingredients": [
+      "3 eggs",
+      "1/2 pepper, a handful of spinach and 3 mushrooms",
+      "2 slices wholegrain toast",
+      "Salt, pepper and cooking spray"
+    ],
+    "steps": [
+      "Chop the vegetables and cook them in a non-stick pan for 3 minutes.",
+      "Beat the eggs, season, and pour over the vegetables.",
+      "Cook on low heat until set, then fold.",
+      "Serve with the toast."
+    ],
+    "image": "images/meal-veggie-omelette-and-wholegrain-toast.svg"
+  },
+  {
+    "id": 308,
+    "name": "Turkey & Hummus Wholegrain Wrap",
+    "goal": "Maintenance",
+    "type": "Lunch",
+    "minutes": 10,
+    "kcal": 425,
+    "protein": 32,
+    "carbs": 42,
+    "fat": 14,
+    "why": "Quick to make and easy to pack for university or work.",
+    "ingredients": [
+      "1 large wholegrain tortilla",
+      "100 g sliced turkey breast",
+      "2 tbsp hummus",
+      "Lettuce, tomato and grated carrot"
+    ],
+    "steps": [
+      "Spread the hummus over the tortilla.",
+      "Layer the turkey and vegetables down the middle.",
+      "Roll tightly, cut in half and serve."
+    ],
+    "image": "images/meal-turkey-and-hummus-wholegrain-wrap.svg"
+  },
+  {
+    "id": 309,
+    "name": "Tuna Pasta Salad",
+    "goal": "Maintenance",
+    "type": "Dinner",
+    "minutes": 20,
+    "kcal": 555,
+    "protein": 42,
+    "carbs": 60,
+    "fat": 16,
+    "why": "Combines lean protein and whole-grain carbohydrates; good warm or cold.",
+    "ingredients": [
+      "80 g dry wholewheat pasta",
+      "1 can (120 g drained) tuna in water",
+      "1/2 cucumber, 6 cherry tomatoes, sweetcorn",
+      "1 tbsp olive oil + lemon juice"
+    ],
+    "steps": [
+      "Cook the pasta, drain and rinse under cold water.",
+      "Chop the vegetables.",
+      "Mix the pasta, tuna and vegetables.",
+      "Dress with olive oil and lemon, then season."
+    ],
+    "image": "images/meal-tuna-pasta-salad.svg"
+  }
+]

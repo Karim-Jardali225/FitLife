@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#10223d" text-anchor="middle">
+  <circle cx="110" cy="110" r="106" fill="#ffffff"/>
+  <path d="M112 16 A94 94 0 0 1 112 204 Z" fill="#8fcf9b"/>
+  <path d="M108 112 L108 204 A94 94 0 0 1 16 112 Z" fill="#ffd27a"/>
+  <path d="M108 108 L16 108 A94 94 0 0 1 108 16 Z" fill="#ff9d78"/>
+  <text x="156" y="106">Vegetables</text>
+  <text x="156" y="122">and fruit</text>
+  <text x="70" y="146">Whole</text>
+  <text x="70" y="162">grains</text>
+  <text x="70" y="78">Protein</text>
+</svg>
