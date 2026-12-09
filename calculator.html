@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculators | FitLife</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600;700&family=Funnel+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="images/favicon.svg" alt="">FitLife</a>
+      <button type="button" id="menuBtn" class="btn-light">Menu</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="exercises.html">Exercises</a>
+        <a href="meals.html">Meals</a>
+        <a href="calculator.html" class="current">Calculators</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="log.html">Workout Log</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>BMI and calorie calculators</h1>
+        <p>Both use standard formulas and are for adults (18+).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="two-col">
+          <div class="panel">
+            <h2>BMI</h2>
+
+            <label for="bmiHeight">Height (cm)</label>
+            <input type="number" id="bmiHeight" placeholder="175">
+
+            <label for="bmiWeight">Weight (kg)</label>
+            <input type="number" id="bmiWeight" placeholder="70">
+
+            <button type="button" id="bmiBtn">Calculate BMI</button>
+            <p id="bmiError" class="error"></p>
+          </div>
+
+          <div>
+            <p id="bmiResult" class="result">Your BMI appears here</p>
+            <p id="bmiRange"></p>
+
+            <table>
+              <thead>
+                <tr><th>Category</th><th>BMI</th></tr>
+              </thead>
+              <tbody>
+                <tr class="bmi-row" data-category="Underweight"><td>Underweight</td><td>Below 18.5</td></tr>
+                <tr class="bmi-row" data-category="Healthy weight"><td>Healthy weight</td><td>18.5 to 24.9</td></tr>
+                <tr class="bmi-row" data-category="Overweight"><td>Overweight</td><td>25 to 29.9</td></tr>
+                <tr class="bmi-row" data-category="Obesity"><td>Obesity</td><td>30 and above</td></tr>
+              </tbody>
+            </table>
+            <p class="small">BMI = weight (kg) / height (m) squared. It does not separate muscle from fat, and it is not designed for children, teenagers or pregnant women.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pale">
+      <div class="container">
+        <div class="two-col">
+          <div class="panel">
+            <h2>Daily calories</h2>
+
+            <label for="calSex">Sex</label>
+            <select id="calSex">
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+
+            <label for="calAge">Age (years)</label>
+            <input type="number" id="calAge" placeholder="22">
+
+            <label for="calHeight">Height (cm)</label>
+            <input type="number" id="calHeight" placeholder="175">
+
+            <label for="calWeight">Weight (kg)</label>
+            <input type="number" id="calWeight" placeholder="70">
+
+            <label for="calActivity">Activity level</label>
+            <select id="calActivity">
+              <option value="1.2">Little or no exercise</option>
+              <option value="1.375">Light (1-3 days a week)</option>
+              <option value="1.55" selected>Moderate (3-5 days a week)</option>
+              <option value="1.725">High (6-7 days a week)</option>
+              <option value="1.9">Very high (physical job and training)</option>
+            </select>
+
+            <label for="calGoal">Goal</label>
+            <select id="calGoal">
+              <option value="-500">Lose weight</option>
+              <option value="0" selected>Maintain weight</option>
+              <option value="300">Build muscle</option>
+            </select>
+
+            <button type="button" id="calBtn">Calculate calories</button>
+            <p id="calError" class="error"></p>
+          </div>
+
+          <div>
+            <p id="calResult" class="result">Your daily calories appear here</p>
+            <p id="calDetails"></p>
+
+            <h3>How it is calculated</h3>
+            <ol>
+              <li><strong>BMR</strong> is the energy your body uses at rest (Mifflin-St Jeor equation).<br>
+                Men: 10 x weight + 6.25 x height - 5 x age + 5<br>
+                Women: 10 x weight + 6.25 x height - 5 x age - 161</li>
+              <li><strong>Maintenance</strong> is BMR x your activity level (1.2 to 1.9).</li>
+              <li><strong>Your goal</strong> takes away 500 kcal to lose weight, or adds 300 kcal to build muscle.</li>
+            </ol>
+            <p class="small">This is an estimate, not medical advice.</p>
+            <a class="btn" href="meals.html">See meals</a>
+          </div>
+        </div>
+
+        <button type="button" id="clearBtn" class="btn-light">Clear saved results</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>COSC 333 Web Programming project by Rabah Sakka, Karim Jardali and Yehya Khodor</p>
+      <p>FitLife gives general fitness information, not medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>
