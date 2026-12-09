@@ -1,0 +1,72 @@
+[
+  {
+    "id": 401,
+    "title": "20 push-ups",
+    "text": "Complete 20 push-ups today, in as many sets as you need.",
+    "points": 15,
+    "period": "Daily"
+  },
+  {
+    "id": 402,
+    "title": "Walk 8,000 steps",
+    "text": "Reach 8,000 steps over the day; take the stairs where you can.",
+    "points": 15,
+    "period": "Daily"
+  },
+  {
+    "id": 403,
+    "title": "Drink 2 litres of water",
+    "text": "Keep a bottle with you and sip through the day.",
+    "points": 10,
+    "period": "Daily"
+  },
+  {
+    "id": 404,
+    "title": "10-minute stretch",
+    "text": "Spend 10 minutes stretching your legs, hips, back and shoulders.",
+    "points": 10,
+    "period": "Daily"
+  },
+  {
+    "id": 405,
+    "title": "Plank 3 × 30 seconds",
+    "text": "Hold a forearm plank for 30 seconds, three times.",
+    "points": 15,
+    "period": "Daily"
+  },
+  {
+    "id": 406,
+    "title": "5 portions of fruit & veg",
+    "text": "Eat at least five portions of fruit and vegetables today.",
+    "points": 10,
+    "period": "Daily"
+  },
+  {
+    "id": 407,
+    "title": "3 strength workouts",
+    "text": "Complete three strength-training sessions this week.",
+    "points": 50,
+    "period": "Weekly"
+  },
+  {
+    "id": 408,
+    "title": "150 active minutes",
+    "text": "Reach 150 minutes of moderate activity such as brisk walking or cycling.",
+    "points": 60,
+    "period": "Weekly"
+  },
+  {
+    "id": 409,
+    "title": "Cook 5 healthy meals",
+    "text": "Prepare five meals at home; try ideas from the Meals page.",
+    "points": 40,
+    "period": "Weekly"
+  },
+  {
+    "id": 410,
+    "title": "Log 5 workouts",
+    "text": "Record five exercises or sessions in the Workout Log.",
+    "points": 40,
+    "period": "Weekly"
+  }
+]
