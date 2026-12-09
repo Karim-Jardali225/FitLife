@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | FitLife</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600;700&family=Funnel+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="images/favicon.svg" alt="">FitLife</a>
+      <button type="button" id="menuBtn" class="btn-light">Menu</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="index.html" class="current">Home</a>
+        <a href="exercises.html">Exercises</a>
+        <a href="meals.html">Meals</a>
+        <a href="calculator.html">Calculators</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="log.html">Workout Log</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="home-hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Gym training for beginners</h1>
+          <p>Choose a muscle group to see its exercises. Each one has a muscle diagram, clear steps, and the sets and reps to start with.</p>
+
+          <div class="group-links">
+            <a class="group-link" href="exercises.html" data-group="Chest">Chest</a>
+            <a class="group-link" href="exercises.html" data-group="Back">Back</a>
+            <a class="group-link" href="exercises.html" data-group="Shoulders">Shoulders</a>
+            <a class="group-link" href="exercises.html" data-group="Arms">Arms</a>
+            <a class="group-link" href="exercises.html" data-group="Legs">Legs</a>
+            <a class="group-link" href="exercises.html" data-group="Core">Core</a>
+          </div>
+        </div>
+
+        <img id="bodyMap" class="body-map" src="images/group-legs.svg" alt="Front and back of the body with one muscle group highlighted">
+      </div>
+    </section>
+
+    <section class="logbook">
+      <div class="container">
+        <h2 id="logbookTitle">Your logbook</h2>
+        <div class="stats">
+          <p><strong id="homePoints">0</strong> challenge points</p>
+          <p><strong id="homeWorkouts">0</strong> exercises logged</p>
+          <p><strong id="homeBmi">-</strong> latest BMI</p>
+          <p><strong id="homeCalories">-</strong> kcal a day</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>What's on FitLife</h2>
+
+        <div class="cards">
+          <a class="card card-wide" href="exercises.html">
+            <div class="picture picture-row">
+              <img src="images/push-up.svg" alt="">
+              <img src="images/lat-pulldown.svg" alt="">
+              <img src="images/goblet-squat.svg" alt="">
+            </div>
+            <div class="card-text">
+              <h3>Exercises</h3>
+              <p>18 exercises for 6 muscle groups, with common mistakes and a beginner plan.</p>
+            </div>
+          </a>
+          <a class="card card-wide" href="meals.html">
+            <img class="picture" src="images/meal-salmon-sweet-potato-and-greens.svg" alt="">
+            <div class="card-text">
+              <h3>Meals</h3>
+              <p>9 recipes for losing weight, building muscle or keeping your weight.</p>
+            </div>
+          </a>
+          <a class="card" href="calculator.html">
+            <div class="card-text">
+              <h3>Calculators</h3>
+              <p>Your BMI with a healthy weight range, and your daily calories.</p>
+            </div>
+          </a>
+          <a class="card" href="challenges.html">
+            <div class="card-text">
+              <h3>Challenges</h3>
+              <p>10 daily and weekly challenges that earn points on the leaderboard.</p>
+            </div>
+          </a>
+          <a class="card" href="log.html">
+            <div class="card-text">
+              <h3>Workout Log</h3>
+              <p>Your sets, reps and weights, with your personal bests.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pale">
+      <div class="container">
+        <h2>Your first week</h2>
+
+        <div class="steps">
+          <div>
+            <span class="step-day">Day 1</span>
+            <h3>Get your numbers</h3>
+            <p>Run the <a href="calculator.html">BMI and calorie calculators</a> to see where you are starting.</p>
+          </div>
+          <div>
+            <span class="step-day">Day 2</span>
+            <h3>Learn three exercises</h3>
+            <p>Practise the goblet squat, push-up and seated cable row with light weight.</p>
+          </div>
+          <div>
+            <span class="step-day">Day 3</span>
+            <h3>Plan two meals</h3>
+            <p>Pick <a href="meals.html">meals for your goal</a> and shop for them.</p>
+          </div>
+          <div>
+            <span class="step-day">Day 4 on</span>
+            <h3>Train and log</h3>
+            <p>Train three times a week and <a href="log.html">log each session</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>How much activity adults need</h2>
+        <p class="intro">The World Health Organization recommends <strong>150 to 300 minutes</strong> of moderate activity a week, and muscle strengthening on <strong>2 or more days</strong>. This is one way to plan it.</p>
+
+        <div class="week">
+          <div class="day strength"><strong>Mon</strong>Strength</div>
+          <div class="day"><strong>Tue</strong>30 min walk</div>
+          <div class="day strength"><strong>Wed</strong>Strength</div>
+          <div class="day"><strong>Thu</strong>30 min walk</div>
+          <div class="day strength"><strong>Fri</strong>Strength</div>
+          <div class="day"><strong>Sat</strong>90 min cycle</div>
+          <div class="day rest"><strong>Sun</strong>Rest</div>
+        </div>
+        <p class="small">Source: WHO Guidelines on Physical Activity and Sedentary Behaviour (2020).</p>
+      </div>
+    </section>
+
+    <section class="section section-pale">
+      <div class="container two-col">
+        <h2>Questions beginners ask</h2>
+        <div class="col-big">
+          <details>
+            <summary>I have never been to a gym. Where should I start?</summary>
+            <p>Start with the <a href="exercises.html#plan">beginner plan</a>: three sessions a week with a rest day between them. Learn good form with light weights first.</p>
+          </details>
+          <details>
+            <summary>Is BMI accurate for people who lift weights?</summary>
+            <p>BMI compares weight to height. It does not separate muscle from fat, so very muscular people may get a high BMI. Use it as one indicator, not a diagnosis.</p>
+          </details>
+          <details>
+            <summary>Where is my progress saved?</summary>
+            <p>In your browser, using localStorage. Nothing is sent to a server.</p>
+          </details>
+          <details>
+            <summary>Do I need equipment?</summary>
+            <p>No. Push-ups, lunges, planks, side planks and dead bugs need nothing. Each exercise shows the equipment it uses.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>COSC 333 Web Programming project by Rabah Sakka, Karim Jardali and Yehya Khodor</p>
+      <p>FitLife gives general fitness information, not medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
