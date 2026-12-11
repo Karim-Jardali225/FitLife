@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workout Log | FitLife</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600;700&family=Funnel+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="images/favicon.svg" alt="">FitLife</a>
+      <button type="button" id="menuBtn" class="btn-light">Menu</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="exercises.html">Exercises</a>
+        <a href="meals.html">Meals</a>
+        <a href="calculator.html">Calculators</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="log.html" class="current">Workout Log</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Workout log</h1>
+        <p>Record your sets, reps and weight. Your history is saved in this browser.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <div class="panel">
+          <h2>Add an exercise</h2>
+
+          <label for="logExercise">Exercise</label>
+          <select id="logExercise" disabled>
+            <option value="">Loading...</option>
+          </select>
+
+          <label for="logSets">Sets</label>
+          <input type="number" id="logSets" placeholder="3">
+
+          <label for="logReps">Reps</label>
+          <input type="number" id="logReps" placeholder="10">
+
+          <label for="logWeight">Weight in kg (0 for bodyweight)</label>
+          <input type="number" id="logWeight" placeholder="20">
+
+          <button type="button" id="addBtn">Add to log</button>
+          <p id="logError" class="error"></p>
+        </div>
+
+        <div class="col-big">
+          <div class="stats">
+            <p><strong id="statEntries">0</strong> exercises</p>
+            <p><strong id="statSets">0</strong> sets</p>
+            <p><strong id="statVolume">0</strong> kg lifted</p>
+          </div>
+
+          <h2>History</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Date</th><th>Exercise</th><th>Sets x reps</th><th>Weight</th><th></th></tr>
+              </thead>
+              <tbody id="logBody"></tbody>
+            </table>
+          </div>
+
+          <h2>Personal bests</h2>
+          <ul id="bestList"></ul>
+
+          <button type="button" id="clearBtn" class="btn-light">Clear all entries</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>COSC 333 Web Programming project by Rabah Sakka, Karim Jardali and Yehya Khodor</p>
+      <p>FitLife gives general fitness information, not medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/log.js"></script>
+</body>
+</html>
