@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meals | FitLife</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600;700&family=Funnel+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="images/favicon.svg" alt="">FitLife</a>
+      <button type="button" id="menuBtn" class="btn-light">Menu</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="exercises.html">Exercises</a>
+        <a href="meals.html" class="current">Meals</a>
+        <a href="calculator.html">Calculators</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="log.html">Workout Log</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Meals for your goal</h1>
+        <p>Recipes with ingredients, steps and nutrition. Not sure how much to eat? Use the <a href="calculator.html">calorie calculator</a>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters">
+          <div>
+            <label for="goalFilter">Goal</label>
+            <select id="goalFilter" disabled>
+              <option value="All">All goals</option>
+              <option value="Weight loss">Weight loss</option>
+              <option value="Muscle gain">Muscle gain</option>
+              <option value="Maintenance">Maintenance</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="filterCount" class="small"></p>
+        <p id="statusMessage" class="error"></p>
+
+        <div id="mealContainer" class="cards"></div>
+        <p class="small">Nutrition values are estimates per serving.</p>
+      </div>
+    </section>
+
+    <section class="section section-pale">
+      <div class="container two-col">
+        <img class="plate" src="images/plate.svg" alt="A plate: half vegetables and fruit, a quarter whole grains, a quarter protein">
+        <div class="col-big">
+          <h2>A balanced plate</h2>
+          <ul>
+            <li>Fill <strong>half the plate</strong> with vegetables and fruit.</li>
+            <li>Use <strong>a quarter</strong> for whole grains such as brown rice or oats.</li>
+            <li>Use <strong>a quarter</strong> for protein such as fish, chicken, eggs or beans.</li>
+            <li>Cook with healthy oils such as olive oil, in moderate amounts.</li>
+            <li>Drink water and limit sugary drinks.</li>
+          </ul>
+          <p class="small">Based on the Healthy Eating Plate, Harvard T.H. Chan School of Public Health.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Protein, carbs and fat</h2>
+        <div class="steps">
+          <div>
+            <h3>Protein, 4 kcal per gram</h3>
+            <p>Builds and repairs muscle. Found in chicken, fish, eggs, Greek yogurt, lentils, beans and tofu.</p>
+          </div>
+          <div>
+            <h3>Carbs, 4 kcal per gram</h3>
+            <p>Your main source of energy. Found in oats, rice, wholegrain bread, pasta, potatoes and fruit.</p>
+          </div>
+          <div>
+            <h3>Fat, 9 kcal per gram</h3>
+            <p>Needed for hormones and vitamins A, D, E and K. Found in olive oil, nuts, seeds, avocado and oily fish.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recipe window, opened by the View recipe buttons -->
+    <div id="detailsModal" class="modal">
+      <div class="modal-box">
+        <div class="modal-head">
+          <h2 id="modalTitle"></h2>
+          <button type="button" id="closeModal" class="btn-light">Close</button>
+        </div>
+        <img id="modalImage" class="picture" src="images/meal-tuna-pasta-salad.svg" alt="">
+        <p id="modalWhy"></p>
+        <p class="tip" id="modalNutrition"></p>
+
+        <div class="two-col">
+          <div>
+            <h3>Ingredients</h3>
+            <ul id="modalIngredients"></ul>
+          </div>
+          <div>
+            <h3>Preparation</h3>
+            <ol id="modalSteps"></ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>COSC 333 Web Programming project by Rabah Sakka, Karim Jardali and Yehya Khodor</p>
+      <p>FitLife gives general fitness information, not medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/meals.js"></script>
+</body>
+</html>
