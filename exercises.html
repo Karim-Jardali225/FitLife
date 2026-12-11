@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercises | FitLife</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600;700&family=Funnel+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="images/favicon.svg" alt="">FitLife</a>
+      <button type="button" id="menuBtn" class="btn-light">Menu</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="exercises.html" class="current">Exercises</a>
+        <a href="meals.html">Meals</a>
+        <a href="calculator.html">Calculators</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="log.html">Workout Log</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Exercises by muscle group</h1>
+        <p>Open an exercise to see the muscles it works, how to do it and the mistakes to avoid.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters">
+          <div>
+            <label for="groupFilter">Muscle group</label>
+            <select id="groupFilter" disabled>
+              <option value="All">All groups</option>
+              <option value="Chest">Chest</option>
+              <option value="Back">Back</option>
+              <option value="Shoulders">Shoulders</option>
+              <option value="Arms">Arms</option>
+              <option value="Legs">Legs</option>
+              <option value="Core">Core</option>
+            </select>
+          </div>
+          <div>
+            <label for="nameSearch">Search by name</label>
+            <input type="text" id="nameSearch" placeholder="squat">
+          </div>
+        </div>
+
+        <p id="filterCount" class="small"></p>
+        <p id="statusMessage" class="error"></p>
+
+        <div id="exerciseContainer" class="cards"></div>
+        <p class="small">Dark orange marks the main muscles, light orange the muscles that help.</p>
+      </div>
+    </section>
+
+    <section id="plan" class="section section-pale">
+      <div class="container">
+        <h2>Beginner plan, 3 days a week</h2>
+        <p class="intro">If you have an injury or a medical condition, check with a doctor or physiotherapist first.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Day</th><th>Exercises</th><th>Sets x reps</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Monday</td><td>Goblet squat, push-up, seated cable row, plank</td><td>3 x 8-12 (plank 3 x 20-30 s)</td></tr>
+              <tr><td>Wednesday</td><td>Romanian deadlift, dumbbell shoulder press, lat pulldown, dead bug</td><td>3 x 8-12</td></tr>
+              <tr><td>Friday</td><td>Repeat Monday. Add a little weight or 1-2 reps if every set felt good</td><td>3 x 8-12</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="steps">
+          <div>
+            <h3>Warm up</h3>
+            <p>5 to 10 minutes of brisk walking or cycling, then a few lighter sets of your first exercise.</p>
+          </div>
+          <div>
+            <h3>Main workout</h3>
+            <p>Do squats, presses and rows first. Stop each set with 1 to 3 good reps left.</p>
+          </div>
+          <div>
+            <h3>Cool down</h3>
+            <p>A few minutes of easy movement and stretching. Rest a day before training the same muscles hard.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Sets, reps and rest by goal</h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Goal</th><th>Reps per set</th><th>Sets</th><th>Rest</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Beginner (first months)</td><td>8-12</td><td>2-3</td><td>60-90 s</td></tr>
+              <tr><td>Strength</td><td>3-6</td><td>3-5</td><td>2-3 min</td></tr>
+              <tr><td>Muscle growth</td><td>6-12</td><td>3-4</td><td>1-2 min</td></tr>
+              <tr><td>Muscular endurance</td><td>12-20</td><td>2-3</td><td>30-60 s</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="intro"><strong>Progressive overload:</strong> to keep improving, add a rep, a set or a little weight once you can finish all your sets with good form.</p>
+      </div>
+    </section>
+
+    <!-- Details window, opened by the View details buttons -->
+    <div id="detailsModal" class="modal">
+      <div class="modal-box">
+        <div class="modal-head">
+          <h2 id="modalTitle"></h2>
+          <button type="button" id="closeModal" class="btn-light">Close</button>
+        </div>
+
+        <div class="two-col">
+          <img id="modalImage" class="picture" src="images/push-up.svg" alt="">
+          <div>
+            <p><strong>Muscle group</strong><br><span id="modalGroup"></span></p>
+            <p><strong>Main muscles</strong><br><span id="modalPrimary"></span></p>
+            <p><strong>Helping muscles</strong><br><span id="modalSecondary"></span></p>
+            <p><strong>Equipment</strong><br><span id="modalEquipment"></span></p>
+            <p><strong>Sets x reps</strong><br><span id="modalSetsReps"></span></p>
+          </div>
+        </div>
+
+        <h3>How to do it</h3>
+        <ol id="modalSteps"></ol>
+        <p class="tip"><strong>Tip:</strong> <span id="modalTip"></span></p>
+        <h3>Common mistakes</h3>
+        <ul id="modalMistakes"></ul>
+        <a id="logLink" class="btn" href="log.html">Log this exercise</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>COSC 333 Web Programming project by Rabah Sakka, Karim Jardali and Yehya Khodor</p>
+      <p>FitLife gives general fitness information, not medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/exercises.js"></script>
+</body>
+</html>
