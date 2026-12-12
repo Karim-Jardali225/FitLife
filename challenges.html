@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Challenges | FitLife</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600;700&family=Funnel+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="images/favicon.svg" alt="">FitLife</a>
+      <button type="button" id="menuBtn" class="btn-light">Menu</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="exercises.html">Exercises</a>
+        <a href="meals.html">Meals</a>
+        <a href="calculator.html">Calculators</a>
+        <a href="challenges.html" class="current">Challenges</a>
+        <a href="log.html">Workout Log</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Daily and weekly challenges</h1>
+        <p>Complete a challenge to earn points and move up the leaderboard.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <aside class="panel">
+          <p class="result"><span id="pointsTotal">0</span> points</p>
+          <p><strong id="levelName">Bronze</strong> <span id="rankText"></span></p>
+          <div class="bar"><span id="levelFill"></span></div>
+          <p class="small" id="levelNext"></p>
+
+          <label for="playerName">Your display name</label>
+          <input type="text" id="playerName" maxlength="20">
+          <button type="button" id="saveNameBtn">Save name</button>
+        </aside>
+
+        <div class="col-big">
+          <p id="statusMessage" class="error"></p>
+
+          <h2>Daily</h2>
+          <p class="small">The ticks clear every day. You keep your points.</p>
+          <div id="dailyList"></div>
+
+          <h2>Weekly</h2>
+          <p class="small">Start a new week to clear the ticks. You keep your points.</p>
+          <div id="weeklyList"></div>
+          <button type="button" id="newWeekBtn" class="btn-light">Start a new week</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pale">
+      <div class="container">
+        <h2>Leaderboard</h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rank</th><th>Member</th><th>Level</th><th>Points</th></tr>
+            </thead>
+            <tbody id="leaderboardBody"></tbody>
+          </table>
+        </div>
+
+        <p class="small">Levels: Bronze 0-99, Silver 100-249, Gold 250-499, Platinum 500+ points. The other members are sample data.</p>
+        <button type="button" id="resetBtn" class="btn-light">Reset my progress</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>COSC 333 Web Programming project by Rabah Sakka, Karim Jardali and Yehya Khodor</p>
+      <p>FitLife gives general fitness information, not medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/challenges.js"></script>
+</body>
+</html>
